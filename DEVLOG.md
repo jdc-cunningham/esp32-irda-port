@@ -21,3 +21,7 @@ I'm going to put Tiny Core on it
 My 500CDT has Pentium(r) processor, 64 MB of RAM
 
 <img src="./devlog-images/toshiba-tecra-500cdt.png"/>
+
+9:39 PM
+
+Alright well nvm... I don't have one of those PATA IDE adapter things on hand damn
